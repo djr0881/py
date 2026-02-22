@@ -88,7 +88,7 @@ def draw_union_jack(ax, x0, y0, w, h):
 
 def draw_cook_islands_flag(ax):
     """クック諸島の国旗全体を描く。座標系: 幅2 × 高さ1。"""
-    W, H = 2.0, 1.0
+    W, H = 2, 1
 
     # 青背景（全体）
     ax.add_patch(mpatches.Rectangle((0, 0), W, H, facecolor=BLUE, zorder=0))
